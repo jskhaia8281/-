@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Генерация ключа чита PUBG Mobile</title>
+</head>
+<body>
+    <h1>Генерация ключа чита PUBG Mobile</h1>
+    <form action="generate_key.php" method="post">
+        <label for="username">Ваш игровой ник:</label><br>
+        <input type="text" id="username" name="username"><br>
+        
+        <label for="duration">Выберите длительность ключа:</label><br>
+        <select name="duration">
+            <option value="1D">1 день</option>
+            <option value="7D">7 дней</option>
+            <option value="30D">30 дней</option>
+        </select><br>
+        
+        <button type="submit">Создать ключ</button>
+    </form>
+</body>
+</html>
